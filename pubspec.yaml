@@ -1,0 +1,37 @@
+name: distributor_app
+description: A new Flutter project.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+
+  # API
+  dio: ^5.7.0
+
+  # UI
+  cached_network_image: ^3.3.1
+  google_fonts: ^6.2.1
+  flutter_staggered_animations: ^1.1.1
+  shimmer: ^3.0.0
+
+  # cupertino_icons: ^1.0.8   # keep commented if unused
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/default_avatar.webp
